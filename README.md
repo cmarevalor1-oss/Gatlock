@@ -5,7 +5,7 @@
 
 **Encuentra la falla. La explica. Te entrega el arreglo. En segundos.**
 
-`Agente v2.13.1` · `Página v30.2` · `Demo Day · 3 de diciembre de 2026`
+`Agente v2.14` · `Página v32` · `Demo Day · 3 de diciembre de 2026`
 
 [🌐 Ver GATLOCK en acción](https://gatlock-seguridad.ai.studio/) · [💬 Hablar con GATLOCK](https://agent.jotform.com/01a1ff72a1a870008745db19e4838d0fa34a) · [📚 Biblioteca de vulnerabilidades](https://revisor-seguridad.cmarevalor1.workers.dev/biblioteca.html)
 
@@ -31,6 +31,7 @@ GATLOCK es un agente de IA que revisa el código **sin ejecutarlo** y, por cada 
 | 🧠 **Por qué importa** | El riesgo explicado en palabras claras, con su ficha CWE y OWASP Top 10:2025 |
 | 🛠️ **Cómo arreglarlo** | El código corregido, listo para revisar y aplicar |
 | ✅ **Si el arreglo funcionó** | Con el botón **Verificar parche** |
+| 🧹 **Qué descartó y por qué** | Cada falsa alarma que filtró, con su línea y el motivo (nuevo en la v2.14) |
 
 Revisa **JavaScript / Node.js, HTML / React y Python**, además de archivos de servidor (nginx, Apache, Dockerfile, .env). Y también revisa **páginas web publicadas**.
 
@@ -40,25 +41,27 @@ Revisa **JavaScript / Node.js, HTML / React y Python**, además de archivos de s
 
 <div align="center">
 
-| 🏆 **9 de 10** | ✅ **12 de 13** | 🎯 **3 de 3** | ⚡ **~31 s** |
+| 🏆 **9 de 10** | 🎯 **5 de 5** | ✅ **87,5 %** | ⚡ **~14 s** |
 |:---:|:---:|:---:|:---:|
-| fallas sembradas encontradas en una app bancaria de prueba · v2.10, 24/11/2026 | casos de práctica aprobados · v2.10, 24/11/2026 * | casos superados en la última ronda · v2.11, 24/11/2026 | mediana por revisión · v2.10, 24/11/2026 |
+| fallas sembradas encontradas en una app bancaria de prueba · v2.10, 24/11/2026 | objetivos del Reto 6 cumplidos · v2.14, 29/11/2026 | de las pruebas con falla detectadas (14 de 16) · v2.14, 29/11/2026 | mediana por revisión (65 pruebas) · v2.14, 29/11/2026 |
 
 </div>
 
 > **En el mismo caso bancario, Semgrep 1.186.0, una herramienta profesional de referencia, encontró 4 de 10 (24/11/2026, reglas comunitarias de Python y Flask). GATLOCK v2.10 encontró 9.**
+
+**Ronda oficial con la IA real (agente v2.14, 29/11/2026, 65 pruebas en la página publicada) frente a los 5 objetivos del Reto 6:**
+
+| Objetivo | Resultado | Meta | Estado |
+|---|---|---|:---:|
+| OE1 · Catálogo y tecnologías | 13 de 13 casos del catálogo probados (JavaScript/Node.js, HTML/React, Python), más los 10 del banco C y 3 casos ciegos | todos, con detección ≥ 85 % | ✅ |
+| OE2 · Flujo y salida estándar | 95,4 % de respuestas de la IA en formato estándar (62 de 65) | ≥ 95 % | ✅ |
+| OE3 · Diagnóstico y remediación | 100 % de parches verificados (36 de 36) | ≥ 80 % | ✅ |
+| OE4 · Efectividad | 87,5 % de detección (14 de 16); mediana 14,1 s y el 100 % en menos de 1 minuto | ≥ 85 % | ✅ |
+| OE5 · Falsas alarmas | 1 en 10 revisiones de código sano (10 %, caso C10) | < 15 % | ✅ |
+
+> **5 de 5 objetivos cumplidos con la versión vigente.** En la ronda anterior (v2.13.2, 28/11/2026) eran 4 de 5: OE5 tenía 3 falsas alarmas en 11 revisiones sanas, que se corrigieron en la v2.13.3. De las 29 revisiones de esta ronda, 5 salieron incompletas porque un especialista de IA no respondió; las 2 pruebas con falla que no cuentan como detectadas son de esas. Los casos del banco C se prepararon con las fallas que encontraron las pruebas de Fabián Pulido y ya se usaron para corregir el agente, así que no son ciegos.
 >
-> \* Cifra en revisión: en el registro de cambios, esta misma ronda aparece una vez como 12 de 13 y otra como 11 de 12 (falló el caso 8).
-
-**Primera medición de la versión 2.13.1 con la IA real (27/11/2026, 11 revisiones de casos de práctica):**
-
-| 🎯 **7 de 7** | ✅ **0** | ⚠️ **1** | ⏱️ **10 a 85 s** |
-|:---:|:---:|:---:|:---:|
-| casos con falla en los que la encontró | falsas alarmas en 4 revisiones de código sano | hallazgo de más (caso 11, Flask), ya identificado | por revisión; incluyen la verificación "no soy un robot" (pendiente medir el tiempo del agente por separado) |
-
-> Es una muestra pequeña y no es un banco ciego. 2 de las 11 revisiones salieron incompletas: un especialista de IA no respondió (casos 3 y 6), aunque las dos encontraron lo esperado. Hubo además 1 intento que no terminó por un error del servicio de IA (tardó más de 30 s).
->
-> 🧪 **[Ver la evidencia completa de pruebas y rechazo](evidencias/pruebas-y-rechazo.md)** · 📥 **[Descargar en Excel](https://github.com/cmarevalor1-oss/Gatlock/raw/main/evidencias/GATLOCK_pruebas_y_rechazo.xlsx)**: cómo se prueba, qué se rechazó en cada versión, el banco ciego de la v2.12, la revisión frente a OWASP y el detalle de estas 11 revisiones.
+> 🧪 **[Ver la evidencia completa de pruebas y rechazo](evidencias/pruebas-y-rechazo.md)** · 📥 **[Descargar en Excel](https://github.com/cmarevalor1-oss/Gatlock/raw/main/evidencias/GATLOCK_pruebas_y_rechazo.xlsx)** (corte del 29/11/2026): cómo se prueba, qué se rechazó en cada versión, el banco ciego de la v2.12, la revisión frente a OWASP y las rondas oficiales de la v2.13.2 y la v2.14.
 
 ### Casos de éxito
 
@@ -83,23 +86,35 @@ Un atacante podía ejecutar órdenes en el servidor o abrir archivos privados ca
 **7. Librerías viejas con fallas conocidas** · 🟠 Alta / 🟡 Media
 Consultó OSV.dev, la base de datos de Google, y encontró 12 fallas conocidas en 3 librerías (lodash, jsonwebtoken y express), con la versión exacta a la que hay que actualizar.
 
-**8. Código sano, sin falsas alarmas** · ✅
-En 3 de 4 revisiones de código sano no dio ninguna falsa alarma e incluso señaló lo que estaba bien hecho. La alarma de más del cuarto caso se corrigió en versiones posteriores.
+**8. Código sano, casi sin falsas alarmas** · ✅
+En 8 revisiones de código sano con la v2.13.1 (27 y 28/11/2026) no inventó problemas e incluso señaló lo que estaba bien hecho. En la ronda oficial de la v2.14 (29/11/2026) dio 1 falsa alarma en 10 revisiones de código sano (10 %).
 
 ---
 
-## Novedades de la versión 2.13.1 (27/11/2026)
+## Novedades de la versión 2.14 (28/11/2026)
 
-- 🛡️ **Protección contra abuso.** Cada persona puede hacer hasta 5 revisiones por minuto, con un contador exacto. Así nadie puede agotar la IA del servicio.
-- 🤖 **Verificación "no soy un robot"** (Cloudflare Turnstile). Casi siempre es invisible; si hace falta, aparece una casilla abajo a la derecha.
-- 👥 **"¿Quién hace la prueba?"** Se escoge el nombre de la lista del equipo y queda en cada informe.
+- 🧹 **Falsas alarmas a la vista.** El informe muestra cada aviso que el agente descartó, en qué línea y por qué (por ejemplo: "el dato no viene del usuario" o "el código que citó la IA no existe en esa línea").
+- 📊 **Resultado verificado del equipo.** Los indicadores de la página muestran los 5 objetivos con la ronda oficial de pruebas (v2.14, 29/11/2026: 5 de 5), con versión y fecha, y no solo las pruebas guardadas en el navegador de quien la abre.
+- 📄 **Guardar como PDF** también funciona cuando el revisor se abre dentro de la web GATLOCK.
+- 🎙️ **La voz de GATLOCK** en la web es la misma del video (voz Jaider de ElevenLabs).
+- ✅ **132 de 132** pruebas automáticas bien antes de publicar.
 
-## Novedades de la versión 2.13
+## Novedades de las versiones 2.13.2 y 2.13.3 (28/11/2026)
+
+Correcciones con las pruebas de Fabián Pulido, la medición de la v2.13.1 y el banco C:
+
+- ⚙️ **Reglas fijas nuevas:** XSS reflejado en la respuesta, **SSRF** (ficha nueva RV-COD-19), cambio de datos de otro usuario con el id que manda el usuario (IDOR) y contraseña fija comparada con un texto.
+- 🧹 **Menos falsas alarmas:** lista blanca en ORDER BY, ids que salen de la sesión, "claves" sin ningún valor secreto, una línea que solo carga una librería y cobros que ya validan el monto.
+- 🩹 **Parches más confiables:** si el arreglo de la IA conserva la falla, el informe entrega el arreglo probado de la regla fija, y "Verificar parche" lo comprueba.
+- 🔁 Una misma falla dicha dos veces cuenta una vez; si la IA tarda, se reintenta una vez; un package.json ya no queda "incompleto" si OSV.dev respondió.
+
+## Novedades de las versiones 2.13 y 2.13.1 (25 y 27/11/2026)
 
 - ⚙️ **Reglas fijas, sin IA, como Semgrep.** Buscan al instante patrones conocidos (inyección SQL y de comandos, XSS, eval, rutas de archivo, rutas de administración sin rol, contraseñas con MD5, modo de pruebas encendido y más). Si la IA encuentra lo mismo, la falla queda confirmada por las dos.
-- 🧹 **Menos falsas alarmas.** Filtros nuevos: no reporta datos que no vienen del usuario, ni "claves expuestas" que en realidad no tienen ningún valor escrito, ni temas fuera de alcance.
 - ⏱️ **Más rápido.** Límite de tiempo por revisión y el segundo especialista solo entra cuando el código tiene sesiones, archivos, dinero o administración.
-- 📚 **Ficha nueva:** asignación masiva (RV-COD-18). La biblioteca llega a 37 vulnerabilidades.
+- 🛡️ **Protección contra abuso.** Cada persona puede hacer hasta 5 revisiones por minuto, con un contador exacto.
+- 🤖 **Verificación "no soy un robot"** (Cloudflare Turnstile). Casi siempre es invisible; si hace falta, aparece una casilla abajo a la derecha.
+- 👥 **"¿Quién hace la prueba?"** Se escoge el nombre de la lista del equipo y queda en cada informe.
 
 ### Lo que ya traía
 
@@ -109,7 +124,7 @@ En 3 de 4 revisiones de código sano no dio ninguna falsa alarma e incluso seña
 - 📦 **OSV.dev en vivo con doble comprobación.** Dice qué librerías tienen fallas conocidas y a qué versión actualizar, y antes de recomendarla la vuelve a verificar (hasta 3 veces).
 - ✅ **Botón "Verificar parche".** Comprueba si la corrección realmente cerró la falla.
 - 🌐 **Escáner pasivo de páginas web.** Revisa HTTPS, cabeceras de seguridad, cookies, CORS y librerías, sin atacar el sitio.
-- 📚 **Biblioteca de 37 vulnerabilidades**, cada una con su ficha CWE, OWASP Top 10:2025, corrección y forma de comprobarla.
+- 📚 **Biblioteca de 38 vulnerabilidades**, cada una con su ficha CWE, OWASP Top 10:2025, corrección y forma de comprobarla.
 
 ### Inspirado en herramientas de referencia de la industria
 
@@ -132,7 +147,7 @@ En 3 de 4 revisiones de código sano no dio ninguna falsa alarma e incluso seña
 | 🌐 **Web GATLOCK** | La presentación del proyecto: [gatlock-seguridad.ai.studio](https://gatlock-seguridad.ai.studio/) |
 | 🧠 **Revisor de código** | El agente que analiza el código y las páginas web |
 | 💬 **GATLOCK, el asistente** | Conversa contigo sobre seguridad en código hecho con IA: [abrir chat](https://agent.jotform.com/01a1ff72a1a870008745db19e4838d0fa34a) |
-| 📚 **Biblioteca** | [37 fichas de vulnerabilidades](https://revisor-seguridad.cmarevalor1.workers.dev/biblioteca.html) |
+| 📚 **Biblioteca** | [38 fichas de vulnerabilidades](https://revisor-seguridad.cmarevalor1.workers.dev/biblioteca.html) |
 | 🧰 **Reporte de herramientas** | [Qué herramientas, conectores y APIs usa](https://revisor-seguridad.cmarevalor1.workers.dev/herramientas.html) |
 
 ---
@@ -143,7 +158,7 @@ El video de presentación de GATLOCK se armó con estas herramientas:
 
 | Herramienta | Para qué se usó |
 |---|---|
-| 🎙️ **ElevenLabs** | La voz en off del gato. La versión final usa la voz **Jaider** (en una primera versión se usó ttsmaker) |
+| 🎙️ **ElevenLabs** | La voz en off del gato. La versión final usa la voz **Jaider** (en una primera versión se usó ttsmaker). La web usa la misma voz |
 | 🎬 **Kling** | La animación del gato entrando al túnel de código |
 | 🤖 **Claude Code** | La edición en el computador: unir las escenas con la voz, arreglar el inicio en negro y sacar una versión compatible con cualquier reproductor |
 | 🌐 **Google AI Studio** | Las tomas de la [web GATLOCK](https://gatlock-seguridad.ai.studio/) que aparecen en el video |
@@ -154,7 +169,7 @@ El video de presentación de GATLOCK se armó con estas herramientas:
 ## Transparencia
 
 - GATLOCK hace análisis estático: no ejecuta el código ni lanza ataques.
-- Los resultados vienen de pruebas internas del prototipo (versiones 2.10 a 2.13.1, noviembre de 2026); cada cifra indica su versión y su fecha. La versión 2.13.1 tiene una primera medición pequeña (11 revisiones, 27/11/2026); falta un banco ciego nuevo.
+- Los resultados vienen de pruebas internas del prototipo (versiones 2.10 a 2.14, noviembre de 2026); cada cifra indica su versión y su fecha. Las cifras de los 5 objetivos son de la v2.14 (29/11/2026). Falta un banco ciego nuevo con casos que no haya visto quien corrige el agente, y la prueba con usuarios.
 - Ninguna herramienta garantiza seguridad total. Una persona revisa cada corrección antes de aplicarla.
 
 ---
@@ -186,9 +201,9 @@ GATLOCK (Revisor IA de Seguridad de Código) es un proyecto del grupo del Reto 6
 | Observador | Johan Alfonso |
 
 **Aportes destacados**
-- **Camilo Andrés Miranda Fuentes**: desarrolló la auditoría de repositorios GitHub. El agente revisa un repositorio completo a partir de su dirección y rama, conectado a un segundo servicio de análisis en Python (versiones v2.14 a v2.16, en desarrollo).
+- **Camilo Andrés Miranda Fuentes**: desarrolló la auditoría de repositorios GitHub. El agente revisa un repositorio completo a partir de su dirección y rama, conectado a un segundo servicio de análisis en Python (en desarrollo, en una línea de versiones aparte).
 - **Edwin Javier Largo**: el prompt que dio origen a la biblioteca de vulnerabilidades basada en las herramientas del agente, y a la revisión de servidores y páginas web, no solo de código.
-- **Jepher Díaz y Fabián Pulido**: la hoja de pruebas y rechazo (banco ciego) que midió los resultados reales del agente.
+- **Jepher Díaz y Fabián Pulido**: la hoja de pruebas y rechazo (banco ciego) que midió los resultados reales del agente. Las fallas que encontró Fabián dieron origen al banco C y a las correcciones de la v2.13.2 y la v2.13.3.
 
 🤖 Con el apoyo de Claude (Anthropic) como asistente de IA en el código del agente, las pruebas, la documentación y esta vitrina.
 
