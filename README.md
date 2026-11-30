@@ -188,7 +188,7 @@ GATLOCK (Revisor IA de Seguridad de Código) es un proyecto del grupo del Reto 6
 
 **Líderes del proyecto**
 - **Carlos Ibáñez** (profesor): nos dio las pautas para culminar con éxito el proyecto.
-- **Andrés Tarquino**: entregó la *Instrucción Maestra de Operación* y elaboró el objetivo general y los objetivos específicos.
+- **Andrés Tarquino**: apoyó en todas las fases del proceso: entregó la *Instrucción Maestra de Operación* y elaboró el objetivo general y los objetivos específicos.
 
 | Rol | Integrantes |
 |---|---|
