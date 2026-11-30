@@ -190,6 +190,9 @@ GATLOCK (Revisor IA de Seguridad de Código) es un proyecto del grupo del Reto 6
 - **Carlos Ibáñez** (profesor): nos dio las pautas para culminar con éxito el proyecto.
 - **Andrés Tarquino**: apoyó en todas las fases del proceso: entregó la *Instrucción Maestra de Operación* y elaboró el objetivo general y los objetivos específicos.
 
+**Creadora de GATLOCK**
+- **Claudia Margarita Arévalo Ruiz**: creó GATLOCK con la ayuda de Claude (Anthropic) y es la responsable del diseño del agente. También mantiene este repositorio.
+
 | Rol | Integrantes |
 |---|---|
 | Repositorio en GitHub (subir el código y verificar que corra) | Camilo Andrés Miranda Fuentes y Claudia Margarita Arévalo Ruiz |
