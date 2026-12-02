@@ -1,0 +1,378 @@
+﻿"Sección","Campo","Valor"
+"Ficha","a1","Precio"
+"Ficha","a2","Usuarios nuevos de prueba"
+"Ficha","a3","Conversión a pago "
+"Ficha","a4","Retención mensual "
+"Ficha","a5","Revisiones por cliente"
+"Ficha","a6Decision","El mayor riesgo financiero del proyecto radica en el volumen de clientes (conversión y retención) y no en el costo de procesamiento del modelo de IA. Subir la tarifa de consumo de IA de $5 a $50
+por revisión solo impacta el resultado en un 7,2 %
+. Por esta razón, se prioriza validar la conversión a pago ($29.900 COP) durante los usuarios piloto antes de realizar inversiones significativas en campañas de difusión."
+"Ficha","a6Next","1) Conversión y disposición a pagar $29.900 (Líder, 27/11 al 04/12). 2) Costo real de IA por revisión (Arquitecto IA, en las 10 pruebas). 3) Comisión de la pasarela (Líder, antes del 09/12).
+"
+"Ficha","ar1","Media"
+"Ficha","ar2","Baja"
+"Ficha","ar3","Baja"
+"Ficha","ar4","Baja"
+"Ficha","ar5","Media"
+"Ficha","as1","20/11/2026"
+"Ficha","as2","20/11/2026"
+"Ficha","as3","20/11/2026"
+"Ficha","as4","20/11/2026"
+"Ficha","as5","20/11/2026"
+"Ficha","at1","Hipótesis"
+"Ficha","at2","Hipótesis"
+"Ficha","at3","Hipótesis"
+"Ficha","at4","Hipótesis"
+"Ficha","at5","Hipótesis"
+"Ficha","av1","$29.900/mes"
+"Ficha","av2","20/mes"
+"Ficha","av3","10% "
+"Ficha","av4","90% "
+"Ficha","av5","40/mes"
+"Ficha","ax1","Preguntar a pilotos, 27/11 al
+04/12, Líder del proyecto
+"
+"Ficha","ax2","Contar visitas al enlace, Líder"
+"Ficha","ax3","% de pilotos que pagarían,
+Líder"
+"Ficha","ax4","Seguimiento mensual de
+bajas
+"
+"Ficha","ax5","Panel de uso de Cloudflare,
+Arquitecto IA
+"
+"Ficha","billingUnit","Licencia mensual por desarrollador (Plan Individual), cobro mensual."
+"Ficha","challenge","Reto 6 · Sector ITO — Ciberseguridad para código generado con IA"
+"Ficha","costEvidence","Documentación de precios de Cloudflare Workers AI; TRM observada de $3.309,55 por dólar (Superintendencia Financiera, 18/11/2026); precios públicos de lista de Snyk Team (US$25/mes);
+estudio tributario del 20/11/2026 (sin verificación independiente). Con la rampa de clientes de S21 (95 cliente-meses en total): inversión $840.000 + fijos $541.500 (Cloudflare 11 meses + difusión 12
+meses) + variables $146.823 = $1.528.323 COP. Ingreso proyectado del año $2.840.500 COP; resultado operativo antes de renta ≈ $1.312.177 COP. (Nota: El total que muestre la herramienta
+puede ser mayor si calcula 14 clientes estáticos durante los 12 meses)
+"
+"Ficha","costHorizon","12 meses (dic. 2026 a nov. 2027); corte 20/11/2026."
+"Ficha","currency","COP"
+"Ficha","d1","1. Explicación del riesgo en
+lenguaje claro orientada al
+pase a producción
+"
+"Ficha","d2","Corrección sugerida
+accionable y verificable"
+"Ficha","d3","Enfoque acotado en modelo
+demo para validar antes de
+escalar"
+"Ficha","date","2026-11-18"
+"Ficha","db1","Entiende rápido qué falla,
+cómo se explota y si bloquea
+el despliegue, sin perder
+tiempo descifrando alertas
+técnicas confusas.
+"
+"Ficha","db2","Recibe un parche o ajuste
+concreto para resolver el fallo
+sin romper la lógica del código
+ni perder horas buscando
+cómo corregirlo"
+"Ficha","db3","Permite probar el valor real
+con casos controlados y bajo
+riesgo operativo antes de
+comprometer pipelines o
+entornos productivos."
+"Ficha","dc11","SAST tradicional (ej.
+SonarQube / Semgrep):
+reporta reglas/patrones
+técnicos con alto volumen de
+falsos positivos
+(docs.semgrep.dev /
+sonarqube.com).
+"
+"Ficha","dc12","Asistentes genéricos de IA (ej.
+Copilot / chat): explican
+código suelto, pero sin criterio
+estructurado de riesgo para
+salida a producción.
+"
+"Ficha","dc21","SAST tradicional: suele
+indicar el problema o regla,
+pero sin propuesta de parche
+adaptada al contexto del
+fragmento.
+"
+"Ficha","dc22","Asistentes de IA / revisores de
+PR: sugieren cambios de
+código genéricos que pueden
+requerir ajuste manual para
+encajar en el flujo.
+"
+"Ficha","dc31","Plataformas AppSec
+completas (ej. Snyk / GitHub
+Advanced Security): requieren
+configuración, licenciamiento
+o integración amplia desde el
+inicio.
+"
+"Ficha","dc32","Revisión manual o ad-hoc con
+IA: no estandariza criterios de
+prueba ni mide resultados de
+forma consistente."
+"Ficha","dd1","Moderadamente defendible: el
+prompt base es imitable, pero
+se vuelve defendible al ajustar
+el formato de decisión y las
+reglas reales del equipo
+durante el prototipo.
+"
+"Ficha","dd2","Difícil de sostener solo con
+modelo: cualquier LLM puede
+sugerir código, pero es
+defendible si se valida con
+pruebas repetibles y criterios
+claros de aceptación en el
+prototipo"
+"Ficha","dd3","Defendible en ejecución: el
+concepto de prototipo es
+común, pero tu ventaja está
+en la velocidad de iteración y
+en medir con datos reales si
+resuelve el problema.
+"
+"Ficha","de1","Observación de uso y
+retroalimentación de
+desarrolladores sobre alertas
+técnicas; benchmarks /
+OWASP Top 10.
+"
+"Ficha","de2","Pruebas de remediación y
+métricas de tiempo de
+corrección (MTTR);
+documentación de
+remediación asistida
+"
+"Ficha","de3","Necesidad de validar
+precisión y falsos positivos en
+un entorno controlado;
+lineamientos internos y NIST
+AI RMF.
+"
+"Ficha","excludedCosts","Soporte propio posterior al lanzamiento (tiempo, no desembolso), honorarios de contador, renta (depende de la estructura) e IVA (se traslada al cliente)."
+"Ficha","f1","Detección de vulnerabilidades en
+fragmento o archivo de código
+"
+"Ficha","f2","Explicación clara del riesgo y su impacto
+"
+"Ficha","f3","Propuesta de solución (parche de código accionable)"
+"Ficha","fc1","El agente detecta correctamente al
+menos el 85% de las
+vulnerabilidades sembradas en un
+set de prueba, con menos del 15%
+de falsos positivos."
+"Ficha","fc2","Al menos 4 de cada 5
+desarrolladores califican la
+explicación como clara y
+comprensible (≥ 4/5 en encuesta) y
+entienden el riesgo en menos de 2
+minutos."
+"Ficha","fc3","Al menos el 80% de las correcciones
+sugeridas eliminan la vulnerabilidad
+al volver a analizar el código y son
+aplicables sin errores de sintaxis.
+"
+"Ficha","fe1","Observado 21/11/2026 (ronda
+completa de 10 casos, 10:53 a 11:07
+a. m.): de 7 casos con falla
+sembrada (clave expuesta, inyección
+SQL, XSS, control de acceso,
+inyección de comandos, librerías
+viejas y acceso a archivos) el agente
+detectó 7 (100 %), con línea citada.
+Ningún hallazgo fue falso: en 10
+corridas con código sano (casos 7, 8
+y 10) hubo 0 falsas alarmas. Tiempo
+de análisis medido con cronómetro
+en esa ronda: de 10,7 a 72,9 s
+(promedio 33,4 s; mediana 28,6 s).
+Limitación: las pistas de librerías se
+afinaron con el propio caso de
+prueba. Evidencia: un PDF por caso.
+Estado: cumplido; faltan casos ciegos"
+"Ficha","fe2","Pendiente: prueba con 8 personas
+(el criterio pide mínimo 5). Dato
+previo del 21/11/2026: la explicación
+de clave expuesta usa una analogía
+cotidiana (""llave de la casa pegada
+en la puerta"") y las demás explican
+el riesgo en frases cortas; aún no se
+mide si las personas las entienden.
+Estado: pendiente.
+"
+"Ficha","fe3","Observado 21/11/2026: de 6
+correcciones concretas (clave, SQL,
+XSS, control de acceso, comandos
+con execFile y acceso a archivos) 5
+resultan correctas por lectura (83 %;
+meta 80 %). La de acceso a archivos
+falló en esta ronda: dejó solo el
+nombre del archivo, sin la ruta
+completa, y la función dejaría de
+funcionar; en una corrida anterior
+había salido correcta, así que el
+resultado no es estable. Las
+instrucciones se ajustaron con los
+propios casos de prueba. En
+librerías recomienda la última
+versión sin número. Pendiente: reanalizar el código corregido con el
+agente y revisión técnica del
+Especialista AppSec (observación
+propia: la validación del caso 5
+acepta un guion al inicio). Estado:
+parcial.
+"
+"Ficha","financeReviewer","Líder del proyecto, con revisión del Especialista AppSec"
+"Ficha","fixedMonthly","46500"
+"Ficha","forecastNotes","Mes 1 = diciembre 2026 sin ventas; primeros pagos en el mes 2; sin estacionalidad. Los clientes se calculan con decimales y se redondean al entero en cada mes.
+"
+"Ficha","formulaNote","Ingreso del mes = clientes pagadores activos × $29.900."
+"Ficha","ft1","Ejecutar el agente sobre 10
+fragmentos/archivos de código de
+prueba con vulnerabilidades
+conocidas y comparar los hallazgos
+contra el diagnóstico esperado.
+"
+"Ficha","ft2","Presentar los reportes generados a 5
+desarrolladores del equipo y evaluar
+comprensión y tiempo de lectura
+mediante una prueba rápida.
+"
+"Ficha","ft3","Aplicar las correcciones sugeridas
+sobre los casos vulnerables
+detectados y re-evaluar el código (con el agente/SAST y revisión técnica).
+"
+"Ficha","fu1","Desarrollador: Necesita identificar si
+el código tiene fallos críticos de
+seguridad (ej. OWASP Top 10,
+secretos expuestos) antes de pasar
+a producción.
+"
+"Ficha","fu2","Desarrollador / Revisor: Necesita
+entender por qué el hallazgo es peligroso y qué pasaría en producción sin perder tiempo descifrando alertas técnicas."
+"Ficha","fu3","Desarrollador: Necesita una
+sugerencia concreta de corrección para remediar la vulnerabilidad sin romper la funcionalidad actual."
+"Ficha","netPrice","29900"
+"Ficha","outOfScope","Fuera del alcance del modelo demo (MVP) y su justificación:
+Integración directa con pipelines CI/CD o repositorios productivos: Se trabajará con fragmentos y archivos de prueba en un entorno aislado para validar la precisión del agente sin riesgo operativo.
+Remediación automática de código: El demo se limita a identificar, explicar y sugerir el parche; aplicar cambios automáticamente excede el objetivo de validación y requiere gobierno previo.
+Arquitectura productiva, escalabilidad y gestión de identidad (SSO/RBAC): No se construyen componentes de producción ni control de accesos avanzados hasta confirmar el valor del agente con
+usuarios piloto.
+Cobertura multi-proyecto y reglas personalizadas por área: El alcance se acota a vulnerabilidades estándar representativas para probar la hipótesis en menor tiempo y costo.
+"
+"Ficha","paySegment","Desarrolladores independientes y pequeños equipos que publican aplicaciones web con código generado por IA. Decide la compra el propio desarrollador o el Tech Lead.
+"
+"Ficha","price","29900"
+"Ficha","priceEvidence","Hipótesis propia, 20/11/2026. Referencia: Snyk Team US$25 por desarrollador al mes (≈ $82.500 con TRM $3.309,55 del 18/11/2026)"
+"Ficha","problem","Problema / necesidad
+Quien construye aplicaciones con ayuda de IA no sabe si su código es seguro. Salen claves expuestas, librerías con fallas conocidas y campos sin validar, y nadie lo revisa antes de publicar: las herramientas existentes son para especialistas, hablan en técnico y no dicen cómo arreglarlo.
+
+Segmento
+Personas y equipos pequeños (2 a 10) que desarrollan con asistencia de IA y no tienen un especialista en seguridad: desarrolladores junior y empresas de tecnología y servicios del sector ITO."
+"Ficha","productCurrent","Actualmente existen herramientas especializadas en análisis de seguridad de código fuente, como Semgrep, SonarQube, GitHub CodeQL y Snyk, que permiten identificar vulnerabilidades, errores de programación, exposición de credenciales y malas prácticas de seguridad.
+
+Los usuarios pueden generar código mediante herramientas de Inteligencia Artificial, analizarlo utilizando soluciones de seguridad existentes, consultar los hallazgos, revisar su nivel de riesgo y aplicar recomendaciones para corregir las vulnerabilidades detectadas.
+
+Sin embargo, el uso de estas herramientas puede requerir conocimientos técnicos para configurarlas, interpretar sus resultados y determinar cuáles hallazgos representan riesgos reales.
+
+**Oportunidad identificada:** desarrollar un agente de inteligencia artificial que integre análisis estático y comprensión contextual del código, ofreciendo una experiencia sencilla que permita identificar vulnerabilidades, explicar sus riesgos y proponer soluciones concretas, facilitando la revisión de seguridad incluso a usuarios con conocimientos limitados en ciberseguridad.
+"
+"Ficha","project","AGENTE VALIDADOR DE CIBERSEGURIDAD"
+"Ficha","revenueModel","Pago por uso / consumo"
+"Ficha","s20Decision","Mantener la propuesta con ajustes: detección y falsas alarmas cumplen la meta; la calidad del parche cumple por poco (83 %) y no es estable en acceso a archivos; falta evidencia independiente
+(casos ciegos y prueba con usuarios).
+"
+"Ficha","s20Next","Corregir y repetir el caso de acceso a archivos, casos ciegos con código de otras personas, re-análisis de los parches con el agente y prueba con 8 personas (27/11 al 02/12; informe final 02/12).
+"
+"Ficha","sensEffect1","Reducción del −48,5 % del resultado mensual
+(el volumen cae de 14 a 8 clientes)"
+"Ficha","sensEffect2","Reducción del −24,3 % del resultado mensual
+(el volumen cae de 14 a 11 clientes)"
+"Ficha","sensEffect3","Reducción del −19,1 % del resultado mensual "
+"Ficha","sensEvidence1","Alta: Consultar intención de pago en las
+pruebas piloto (Líder)"
+"Ficha","sensEvidence2","Media: Seguimiento mensual del indicador de
+bajas (churn)
+"
+"Ficha","sensEvidence3","Media: Validar disposición a pagar en el piloto"
+"Ficha","sensRange1","Bajo 6 % · Base 10 % (hipótesis de S21) "
+"Ficha","sensRange2","Bajo: 85 % · Base: 90 % (Hipótesis de S21)"
+"Ficha","sensRange3","Bajo: $24.900 · Base: $29.900 (Benchmark
+Snyk ≈ $82.500)
+"
+"Ficha","sensVar1","Conversión a pago "
+"Ficha","sensVar2","Retención mensual"
+"Ficha","sensVar3","Precio neto "
+"Ficha","stage","Prototipo"
+"Ficha","stageEvidence","La necesidad del proyecto se encuentra respaldada por documentación y estándares reconocidos en el ámbito de la ciberseguridad y el desarrollo seguro de software.
+**Fuentes documentales:**
+1. **OWASP Top 10 – 2025:** identifica los principales riesgos de seguridad en aplicaciones web, incluyendo fallas de control de acceso, configuraciones inseguras, inyección y fallas criptográficas.
+Esta fuente permite fundamentar las categorías de vulnerabilidades que se priorizarán en el agente.
+2. **GitHub CodeQL:** documenta el uso de análisis automatizado de código para identificar vulnerabilidades y generar alertas de seguridad. Sirve como referencia para el diseño del mecanismo de inspección.
+3. **Semgrep:** ofrece capacidades de análisis estático para identificar patrones de código inseguro y apoyar la detección de vulnerabilidades.
+4. **SonarQube:** proporciona funcionalidades de análisis de código para identificar problemas de calidad y seguridad.
+**Evidencias que generará el prototipo:**
+- Capturas de pantalla del funcionamiento del agente.
+- Fragmentos de código vulnerable utilizados en las pruebas.
+- Reportes de vulnerabilidades detectadas y clasificadas.
+- Comparación de resultados antes y después de aplicar las correcciones.
+- Pruebas con código seguro para evaluar la precisión de las detecciones.
+Estas fuentes y evidencias permitirán fundamentar la problemática, justificar la solución propuesta y evaluar el funcionamiento del prototipo."
+"Ficha","stageQuestion","¿Cómo podemos comprobar que un agente de inteligencia artificial es capaz de analizar código generado por IA, detectar vulnerabilidades reales, clasificar su nivel de riesgo y proponer soluciones de seguridad claras y efectivas?"
+"Ficha","unitMeaning","Un desarrollador con suscripción Plan Individual pagada en el mes."
+"Ficha","valueProp","Para equipos de desarrollo y revisores técnicos de software que necesitan asegurar su código antes de salir a producción, nuestro agente de IA detecta vulnerabilidades en el código fuente, explica
+sus riesgos en lenguaje claro y propone soluciones accionables para desplegar con mayor rapidez, seguridad y confianza.
+Si necesitas separarlo en dos frases cortas para campos distintos del formulario:
+Segmento: Equipos de desarrollo de software y revisores técnicos (AppSec / Tech Leads) responsables de validar la calidad y seguridad del código antes de salir a producción.
+Propuesta de valor: Un agente de IA que identifica vulnerabilidades en el código fuente, explica su impacto en lenguaje claro y propone correcciones accionables para mitigar riesgos sin frenar el
+despliegue."
+"Ficha","variablePerUnit","1546"
+"S21 proyección","Mes 1","0 unidades · ingreso 0 · preparación y lanzamiento (dic. 2026)"
+"S21 proyección","Mes 2","2 unidades · ingreso 59800 · primeros 2 pagos"
+"S21 proyección","Mes 3","4 unidades · ingreso 119600 · 20 pruebas × 10 % = 2 nuevos; retención 90 %"
+"S21 proyección","Mes 4","5 unidades · ingreso 149500 · 20 pruebas × 10 % = 2 nuevos; retención 90 %"
+"S21 proyección","Mes 5","7 unidades · ingreso 209300 · 20 pruebas × 10 % = 2 nuevos; retención 90 %"
+"S21 proyección","Mes 6","8 unidades · ingreso 239200 · 20 pruebas × 10 % = 2 nuevos; retención 90 %"
+"S21 proyección","Mes 7","9 unidades · ingreso 269100 · 20 pruebas × 10 % = 2 nuevos; retención 90 %"
+"S21 proyección","Mes 8","10 unidades · ingreso 299000 · 20 pruebas × 10 % = 2 nuevos; retención 90 %"
+"S21 proyección","Mes 9","11 unidades · ingreso 328900 · 20 pruebas × 10 % = 2 nuevos; retención 90 %"
+"S21 proyección","Mes 10","12 unidades · ingreso 358800 · 20 pruebas × 10 % = 2 nuevos; retención 90 %"
+"S21 proyección","Mes 11","13 unidades · ingreso 388700 · 20 pruebas × 10 % = 2 nuevos; retención 90 %"
+"S21 proyección","Mes 12","14 unidades · ingreso 418600 · 20 pruebas × 10 % = 2 nuevos; retención 90 %"
+"A6 costo 1","Desarrollo (Tiempo Propio)","Desarrollo inicial · Por unidad · 20000 × 40 = 800000 · Hipótesis (horas reales
+por confirmar)"
+"A6 costo 2","Dominio","Desarrollo inicial · Anual · 40000 × 1 = 40000 · Estimado"
+"A6 costo 3","Cloudflare Workers Paid","Fijo recurrente · Mensual · 16500 × 1 = 16500 · US$5 × TRM 3.300; se
+paga desde el mes 2"
+"A6 costo 4","Difusion y Materiales","Fijo recurrente · Mensual · 30000 × 1 = 30000 · Hipótesis
+"
+"A6 costo 5","IA por Revisión","Variable · Por unidad · 200 × 1 = 200 · Estimado: $5 pesos por
+revisión × 40 revisiones
+por cliente al mes
+"
+"A6 costo 6","Pasarela de Pagos ","Variable · Por unidad · 1047 × 1 = 1047 · 3,5 % de $29.900
+(hipótesis)
+"
+"A6 costo 7","ICA Bogotá","Variable · Por unidad · 299 × 1 = 299 · 1,0 % de $29.900
+(estudio tributario)"
+"A6 costo 8","","Fijo recurrente · Único ·  ×  = 0 · "
+"A6 costo 9","","Fijo recurrente · Mensual ·  ×  = 0 · "
+"A6 escenario","Pesimista","unidades 5 · precio 24900 · variable 1921 · fijo 46500 · Poca conversión,
+precio rebajado a
+$24.900 e IA a
+$20/revisión ($800 +
+$872 + $249)
+"
+"A6 escenario","Base","unidades 14 · precio 29900 · variable 1546 · fijo 46500 · Supuestos de S21: 20
+pruebas/mes,
+conversión 10 %,
+retención 90 % (Mes
+12"
+"A6 escenario","Optimista","unidades 23 · precio 29900 · variable 1546 · fijo 46500 · Más visitas o mejor
+conversión; mismo
+precio y costos de
+operación
+"

@@ -149,6 +149,7 @@ Correcciones con las pruebas de Fabián Pulido, la medición de la v2.13.1 y el 
 | 💬 **GATLOCK, el asistente** | Conversa contigo sobre seguridad en código hecho con IA: [abrir chat](https://agent.jotform.com/01a1ff72a1a870008745db19e4838d0fa34a) |
 | 📚 **Biblioteca** | [38 fichas de vulnerabilidades](https://revisor-seguridad.cmarevalor1.workers.dev/biblioteca.html) |
 | 🧰 **Reporte de herramientas** | [Qué herramientas, conectores y APIs usa](https://revisor-seguridad.cmarevalor1.workers.dev/herramientas.html) |
+| 🎤 **Material del Demo Day** | [Videos, pitch y finanzas que vieron los jurados](demo-day/) |
 
 ---
 
