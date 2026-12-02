@@ -1,32 +1,29 @@
-# Instrucciones del agente de IA (GATLOCK v2.14)
+# Instrucciones del agente de IA de GATLOCK
 
-Evidencia de la actividad **"Instrucciones del agente"** (24 al 25/11/2026). Aquí se enuncian los principios que siguen las instrucciones de la IA del revisor de seguridad. El texto completo de las instrucciones es parte del código del agente y no se publica.
+Evidencia de la actividad **"Instrucciones del agente"** (24 al 25/11/2026).
+
+## Qué son
+
+Son las instrucciones que guían a los **dos especialistas de IA** del revisor de seguridad: uno revisa el código en general y el otro se enfoca en el control de acceso y la lógica de negocio. Se basan en la *Instrucción Maestra de Operación* entregada por **Andrés Tarquino**, quien apoyó en todas las fases del proceso, y en el prompt de **Edwin Javier Largo**, que dio origen a la biblioteca de vulnerabilidades y a la revisión de servidores y páginas web. El texto completo es parte del código del agente y no se publica.
 
 ## La regla de oro
 
-> **No reportar nada que no se pueda señalar en una línea concreta del código recibido. Si no hay evidencia directa, no se reporta.**
+> **No se reporta nada que no se pueda señalar en una línea concreta del código.**
 
-Esta regla no solo se le pide a la IA: el agente la **verifica** antes de entregar el informe. Si un hallazgo no se puede ubicar en el código revisado, se descarta y aparece en el informe como **falsa alarma descartada**, con su motivo.
+## Principios
 
-## Principios de las instrucciones
+- **Tecnologías objetivo:** JavaScript/Node.js, React/HTML, Python y archivos de servidor.
+- **Formato fijo:** cada hallazgo se entrega siempre con la misma estructura (dónde está, qué tan grave es, por qué importa y cómo arreglarlo).
+- **Protección contra instrucciones escondidas:** si el código revisado trae órdenes dirigidas a la IA, se ignoran.
+- **Verificación de evidencia:** antes de entregar el informe, el agente comprueba que cada hallazgo tenga respaldo en el código; lo que no lo tiene se descarta como falsa alarma.
+- **Explicación en español sencillo:** el riesgo se explica con palabras claras, para cualquier persona.
 
-| Principio | En pocas palabras |
-|---|---|
-| 🎯 **Evidencia primero** | Cada hallazgo indica la línea y el fragmento exacto donde está la falla. |
-| 👥 **Dos especialistas de IA** | Uno revisa el código en general y otro se enfoca en control de acceso y lógica de negocio. |
-| 🛡️ **El código es solo un dato** | Si el código revisado trae instrucciones dirigidas a la IA, se ignoran. |
-| ✅ **Lo seguro no se reporta** | Si el código ya está bien protegido, no se inventan problemas. |
-| 🧠 **Explicación clara** | El riesgo se cuenta en lenguaje simple, para cualquier persona. |
-| 🛠️ **Arreglo que funcione** | La corrección propuesta debe poder aplicarse sin romper el programa. |
-| 📏 **Gravedad y certeza** | Cada hallazgo dice qué tan grave es y si está confirmado o depende del contexto. |
-| 🧹 **Transparencia** | El informe muestra también las falsas alarmas que se descartaron y por qué. |
+## Documentos de referencia
 
-## Documentos relacionados
-
-- 📚 [Biblioteca de vulnerabilidades](https://revisor-seguridad.cmarevalor1.workers.dev/biblioteca.html): las fallas que revisa el agente, con su ficha CWE y OWASP Top 10:2025.
-- 🧰 [Reporte de herramientas, conectores y APIs](https://revisor-seguridad.cmarevalor1.workers.dev/herramientas.html): qué herramienta hace cada revisión.
-- 🧪 [Evidencia de pruebas y rechazo](pruebas-y-rechazo.md): cómo se midieron los resultados, incluidas las falsas alarmas.
-- 🏆 [Vitrina de GATLOCK](../README.md): resultados, equipo y ecosistema del proyecto.
+- 🏆 [Vitrina de GATLOCK](https://github.com/cmarevalor1-oss/Gatlock)
+- 📚 [Biblioteca de vulnerabilidades](https://revisor-seguridad.cmarevalor1.workers.dev/biblioteca.html)
+- 🧰 [Reporte de herramientas, conectores y APIs](https://revisor-seguridad.cmarevalor1.workers.dev/herramientas.html)
+- 🧪 [Evidencia de pruebas y rechazo](https://github.com/cmarevalor1-oss/Gatlock/blob/main/evidencias/pruebas-y-rechazo.md)
 
 ---
 Claudia Margarita Arévalo Ruiz es la creadora de GATLOCK (con ayuda de Claude) y la responsable del diseño del agente.
