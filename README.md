@@ -10,6 +10,7 @@
 [🌐 Ver GATLOCK en acción](https://gatlock-seguridad.ai.studio/) · [💬 Hablar con GATLOCK](https://agent.jotform.com/01a1ff72a1a870008745db19e4838d0fa34a) · [📚 Biblioteca de vulnerabilidades](https://revisor-seguridad.cmarevalor1.workers.dev/biblioteca.html)
 
 <a href="https://github.com/cmarevalor1-oss/Gatlock/raw/main/evidencias/GATLOCK_pruebas_y_rechazo.xlsx"><img src="https://img.shields.io/badge/%F0%9F%93%A5%20Descargar-Evidencia%20de%20pruebas%20(Excel)-1D6F42?style=for-the-badge" alt="Descargar evidencia de pruebas en Excel"></a>
+<a href="https://github.com/cmarevalor1-oss/Gatlock/raw/main/demo-day/GATLOCK_finanzas_semana6.xlsx"><img src="https://img.shields.io/badge/%F0%9F%93%A5%20Descargar-Finanzas%20y%20costos%20(Excel)-1D6F42?style=for-the-badge" alt="Descargar finanzas y costos en Excel"></a>
 
 </div>
 
@@ -151,6 +152,7 @@ Correcciones con las pruebas de Fabián Pulido, la medición de la v2.13.1 y el 
 | 🧰 **Reporte de herramientas** | [Qué herramientas, conectores y APIs usa](https://revisor-seguridad.cmarevalor1.workers.dev/herramientas.html) |
 | 🎤 **Material del Demo Day** | [Videos, pitch y finanzas que vieron los jurados](demo-day/) |
 | 💰 **Costos de la startup (Gemini)** | Conversación con Gemini que el equipo usó para estimar los costos de lanzar la startup en Colombia (24/11/2026): [ver en Gemini](https://gemini.google.com/share/a9d21247ba75) |
+| 📊 **Finanzas del proyecto (Excel)** | Precio, proyección de 12 meses, costos y escenarios (semana 6): [descargar Excel](https://github.com/cmarevalor1-oss/Gatlock/raw/main/demo-day/GATLOCK_finanzas_semana6.xlsx) · [ver resumen](demo-day/LEEME.md#modelo-de-negocio-y-finanzas-semana-6) |
 
 ---
 
