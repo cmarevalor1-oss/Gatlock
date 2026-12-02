@@ -150,6 +150,7 @@ Correcciones con las pruebas de Fabián Pulido, la medición de la v2.13.1 y el 
 | 📚 **Biblioteca** | [38 fichas de vulnerabilidades](https://revisor-seguridad.cmarevalor1.workers.dev/biblioteca.html) |
 | 🧰 **Reporte de herramientas** | [Qué herramientas, conectores y APIs usa](https://revisor-seguridad.cmarevalor1.workers.dev/herramientas.html) |
 | 🎤 **Material del Demo Day** | [Videos, pitch y finanzas que vieron los jurados](demo-day/) |
+| 💰 **Costos de la startup (Gemini)** | Conversación con Gemini que el equipo usó para estimar los costos de lanzar la startup en Colombia (24/11/2026): [ver en Gemini](https://gemini.google.com/share/a9d21247ba75) |
 
 ---
 
