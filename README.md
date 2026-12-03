@@ -221,3 +221,7 @@ GATLOCK (Revisor IA de Seguridad de Código) es un proyecto del grupo del Reto 6
 © 2026 · Todos los derechos reservados
 
 </div>
+
+---
+
+**© 2026 Claudia Margarita Arévalo Ruiz y equipo GATLOCK. Todos los derechos reservados.** Este repositorio es solo para consulta y evaluación: no se permite copiar, redistribuir ni usar GATLOCK con fines comerciales sin autorización escrita (ver [LICENSE](LICENSE)). El revisor público funciona en modo demostración; para usarlo, solicita un código de acceso a su creadora.
